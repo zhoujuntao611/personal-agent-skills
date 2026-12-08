@@ -3,7 +3,7 @@ param(
     [ValidateSet('global','research','product')][string]$Profile = 'global',
     [string]$Project,
     [string]$SkillsRoot,
-    [ValidateSet('copy','junction')][string]$Mode = 'copy',
+    [ValidateSet('copy','junction','link')][string]$Mode = 'copy',
     [string]$Manifest,
     [switch]$Apply
 )

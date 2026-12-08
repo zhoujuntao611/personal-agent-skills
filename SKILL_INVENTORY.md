@@ -117,7 +117,7 @@
 
 个人技能中，专利保留 MIT 许可证，Jupyter 保留 Apache-2.0；其余缺少可验证的包级许可/来源记录，标记 `not-declared` / `license-required`，没有根据 Matplotlib 等依赖库的许可证推断技能许可。专利 README 有作者链接，但未恢复出安装时的准确仓库 revision。原路径与许可证文件证据均保留。
 
-版本目录仅本地 Git 管理，无远端、未发布。跨设备部署现有私用副本，公开分享前仍须核对授权和第三方 notices。完整 provenance 与 manifest/license 文件哈希见 `registry/third-party-sources.json`。
+版本目录已按用户要求接入本人私有 GitHub 仓库，未公开发布。跨设备部署现有私用副本，公开分享前仍须核对授权和第三方 notices。完整 provenance 与 manifest/license 文件哈希见 `registry/third-party-sources.json`。
 
 ## 发现、选择与调用验证
 

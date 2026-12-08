@@ -197,6 +197,30 @@ class DeploymentTests(unittest.TestCase):
             self.run_manager("deploy", "--skills-root", self.target, "--apply", success=False)
         self.assertFalse(self.target.exists())
 
+    def test_portable_link_reuses_source_and_can_be_restored(self):
+        result = self.run_manager("deploy", "--skills-root", self.target, "--mode", "link", "--apply")
+        destination = self.target / self.entry["name"]
+        self.assertTrue(manage.linked(destination))
+        self.assertEqual(destination.resolve(), self.source.resolve())
+        repeated = self.run_manager("deploy", "--skills-root", self.target, "--mode", "link", "--apply")
+        self.assertEqual(repeated["skills"][0]["status"], "skip-identical")
+        restored = self.run_manager("restore", "--manifest", result["manifest"], "--apply")
+        retained = Path(restored["moves"][0]["destination"])
+        self.assertTrue(self.source.exists())
+        self.assertEqual(retained.resolve(), self.source.resolve())
+        if os.name == "nt":
+            os.rmdir(retained)
+        else:
+            retained.unlink()
+
+    def test_portable_link_refuses_an_existing_custom_skill(self):
+        destination = self.target / self.entry["name"]
+        destination.mkdir(parents=True)
+        marker = destination / "custom.txt"
+        marker.write_text("Keep my skill", encoding="utf8")
+        self.run_manager("deploy", "--skills-root", self.target, "--mode", "link", "--apply", success=False)
+        self.assertEqual(marker.read_text("utf8"), "Keep my skill")
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

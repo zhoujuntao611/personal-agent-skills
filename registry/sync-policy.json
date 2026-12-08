@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "repository": "zhoujuntao611/personal-agent-skills",
+  "url": "https://github.com/zhoujuntao611/personal-agent-skills.git",
+  "visibility": "private",
+  "remote": "origin",
+  "branch": "main",
+  "deployment_mode": "link",
+  "excluded_local_directories": ["backups", "evidence", "state"],
+  "notes": "Private same-owner backup and version sync. Credentials and full user config are not committed. Local Git metadata and audit reports remain private."
+}

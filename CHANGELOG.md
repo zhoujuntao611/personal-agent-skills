@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## 2026-12-08 · GitHub 与 Windows 跨设备同步
+
+- 按用户明确要求，将仓库同步到本人私有 GitHub： https://github.com/zhoujuntao611/personal-agent-skills 。原审计提交和版本标签保留。
+- 增加 `registry/sync-policy.json`，固定个人私有仓库、origin 和 main；完整配置、凭据、备份、证据及 state 不提交。私有仓库保留历史审计元数据，不向新设备应用旧绝对路径。
+- `manage.py` 和 PowerShell 包装新增 `--mode link`：Windows 使用 junction，macOS/Linux 使用目录符号链接。现有技能正文、源内容哈希与当前部署入口不变。
+- 新增 `scripts/sync.py`：默认只看状态；拉取只允许工作区干净且可快进；推送前校验技能与出站文件，不自动提交、强推或覆盖本地修改。
+- 新增 Windows 首次克隆、按项目启用与日常同步步骤；说明 copy 部署不会随 Git 更新，持续同步使用 link 部署。
+- 官方文档确认 ChatGPT Work 也支持 Skills；本次仅提供兼容性说明，没有向 Work 安装新插件或修改其设置。
+- 管理器 19 项测试与 Git 同步 10 项真实本地仓库测试通过；GitHub 回读与克隆校验结果保存在本机 evidence/。
+- 本次只操作当前可访问电脑；另一台 Windows 尚未连接，本机的独立克隆部署验证不代表已经在另一台电脑安装。
+
 ## 2026-12-08 · 初次全机审计与可恢复整理
 
 ### 已实际完成

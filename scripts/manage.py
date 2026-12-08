@@ -256,6 +256,14 @@ def make_junction(source, target):
                    check=True, capture_output=True, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
 
 
+def make_link(source, target):
+    """Use a Windows junction or a POSIX directory symlink to the local clone."""
+    if os.name == "nt":
+        make_junction(source, target)
+    else:
+        target.symlink_to(source, target_is_directory=True)
+
+
 def write_json(path, data):
     temporary = path.with_name(path.name + ".tmp-" + uuid.uuid4().hex)
     temporary.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -290,6 +298,8 @@ def deploy(args, repo):
             write_json(manifest_path, manifest)
             if args.mode == "junction":
                 make_junction(source, target)
+            elif args.mode == "link":
+                make_link(source, target)
             else:
                 shutil.copytree(source, target, ignore=shutil.ignore_patterns(".git", "__pycache__", "*.pyc"))
             require(tree_hash(target, allow_root_link=True) == entry["tree_sha256"], f"Deployed tree hash mismatch: {target}")
@@ -330,7 +340,7 @@ def restore(args, repo):
         require(target == root / name, f"Restore target is outside the recorded skills root: {target}")
         require(target.exists(), f"Deployed target is missing: {target}")
         if linked(target):
-            require(entry["mode"] == "junction" and target.resolve() == Path(entry["source"]).resolve(),
+            require(entry["mode"] in {"junction", "link"} and target.resolve() == Path(entry["source"]).resolve(),
                     f"Deployed target link changed: {target}")
         require(tree_hash(target, allow_root_link=True) == entry["tree_sha256"], f"Skill was modified; restore refused: {target}")
         destination = destination_root / name
@@ -366,7 +376,7 @@ def main(argv=None):
     parser.add_argument("--profile", choices=("global", "research", "product"), default="global")
     parser.add_argument("--project")
     parser.add_argument("--skills-root")
-    parser.add_argument("--mode", choices=("copy", "junction"), default="copy")
+    parser.add_argument("--mode", choices=("copy", "junction", "link"), default="copy")
     parser.add_argument("--manifest")
     parser.add_argument("--apply", action="store_true")
     args = parser.parse_args(argv)
