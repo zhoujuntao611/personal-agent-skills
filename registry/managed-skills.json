@@ -326,6 +326,44 @@
         "git": null
       },
       "redistribution": "permitted"
+    },
+    {
+      "id": "uav-gnss-paper-supervisor",
+      "name": "uav-gnss-paper-supervisor",
+      "category": "research",
+      "relative_path": "skills/research/uav-gnss-paper-supervisor",
+      "original_path": "D:\\Codex\\personal-agent-skills\\skills\\research\\uav-gnss-paper-supervisor",
+      "sha256": "587ba5276e20ce1a9a182bce423857ead3e007777304c0c2d0b30d5646ed9442",
+      "tree_sha256": "881714cb63d4fb49099e4416baaae3ab59bd7b92fab1138f9b6d9bd1d2e31e03",
+      "provenance": {
+        "kind": "personal-domain-adaptation",
+        "source_urls": [
+          "https://github.com/HKUSTDial/Supervisor-Skills"
+        ],
+        "license": "CC-BY-NC-SA-4.0",
+        "license_evidence": [
+          {
+            "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\uav-gnss-paper-supervisor\\LICENSE",
+            "sha256": "8a3c4c4d77edc85ad0bcfeb0421c6fb3c34f8deca6a2b42372a2949b79baf9bd",
+            "detected": "CC-BY-NC-SA-4.0"
+          }
+        ],
+        "manifests": [],
+        "git": {
+          "root": "https://github.com/HKUSTDial/Supervisor-Skills",
+          "urls": [
+            "https://github.com/HKUSTDial/Supervisor-Skills.git"
+          ],
+          "head": "364d96236dab51eacbeb45bcfb56ebd7e3938d5c"
+        },
+        "adaptation_notice": "ATTRIBUTION.md; domain rules and five writing-case analyses added 2026-12-08. Original user skills unchanged."
+      },
+      "redistribution": "permitted",
+      "license_conditions": [
+        "attribution",
+        "noncommercial",
+        "sharealike"
+      ]
     }
   ]
 }

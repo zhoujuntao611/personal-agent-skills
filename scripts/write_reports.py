@@ -7,6 +7,10 @@ def read(p):return json.loads((ROOT/p).read_text('utf8'))
 def save(p,lines):
  text='\n'.join(lines).rstrip()+'\n'
  target=ROOT/p
+ if p=='SKILL_INVENTORY.md' and (ROOT/'registry/customizations.json').exists():
+  count=len(read('registry/managed-skills.json')['skills'])
+  note=f'> 本文保留初次全机盘点快照；当前注册清单为 {count} 个技能。后续 Supervisor 定制与验证见 SUPERVISOR_REVIEW.md、registry/customizations.json 和 CHANGELOG.md。\n'
+  text=text.replace('# Agent Skills 全机盘点与整理结果\n','# Agent Skills 全机盘点与整理结果\n\n'+note,1)
  marker='## 2026-12-08 · 初次全机审计与可恢复整理'
  if p=='CHANGELOG.md' and target.exists():
   old=target.read_text('utf8')
@@ -17,7 +21,7 @@ def link(path,label=None):
 def compact(s):return re.sub(r'\s+',' ',str(s)).strip()
 
 def main():
- inv=read('registry/inventory.json');managed=read('registry/managed-skills.json')['skills'];migration=read('registry/migration.json');runtime=read('registry/runtime-verification.json')['projects'];env=read('registry/environment-verification.json')
+ inv=read('registry/inventory.json');migration=read('registry/migration.json');managed=migration['skills'];runtime=read('registry/runtime-verification.json')['projects'];env=read('registry/environment-verification.json')
  before=read('evidence/runtime-before.json')['skills_response']['result']['data'];after=read('evidence/runtime-all-projects.json')['skills_response']['result']['data']
  def tokens(s):
   from build_inventory import context_tokens

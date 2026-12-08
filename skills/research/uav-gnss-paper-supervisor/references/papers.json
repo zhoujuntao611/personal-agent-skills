@@ -1,0 +1,237 @@
+{
+  "selection": "Seven purposively selected writing cases, 2010-2025; IEEE TSP, Automatica, ITM, PLANS and NAVIGATION. Not a systematic review, citation quota or universal venue style. Six local full texts (108 pages); one author-manuscript case read through cached sections with access limits recorded.",
+  "papers": [
+    {
+      "id": "smith",
+      "title": "UAS-Based Radio Frequency Interference Localization Using Power Measurements",
+      "authors": [
+        "Casey Smith",
+        "Haoming Yan",
+        "Osama Abdul Hafez",
+        "Jeremy Hopwood",
+        "Mathieu Joerger"
+      ],
+      "doi": "10.33012/2024.19570",
+      "official_url": "https://www.ion.org/publications/abstract.cfm?articleID=19570",
+      "full_text_url": "https://www.hopwoodlab.com/assets/papers/smithUASbasedRadioFrequency2024.pdf",
+      "full_text_version": "作者公开稿，16页；正式记录1169–1183共15页",
+      "pdf_pages": 16,
+      "pdf_sha256": "0e0a0b7e371a9bc43a42cb37f9b59dc6a0558c77b9052945c41e5342b63cc5b1",
+      "metadata_checked_date": "2026-12-08",
+      "crossref_url": "https://api.crossref.org/works/10.33012%2F2024.19570",
+      "crossref_verified": true,
+      "award": "未核实到该文获奖记录；按同主题 ITM 参考论文纳入",
+      "award_verified_url": null,
+      "access": "full text available; selected sections read",
+      "selected_pdf_pages_read": [
+        1,
+        2,
+        3,
+        8,
+        9,
+        10,
+        13
+      ],
+      "visual_page_checked": 2,
+      "not_included": "No full paper, figures or copied paragraphs bundled."
+    },
+    {
+      "id": "lee",
+      "title": "Performance Evaluation and Hybrid Application of the Greedy and Predictive UAV Trajectory Optimization Methods for Localizing a Target Mobile Device",
+      "authors": [
+        "Halim Lee",
+        "Jiwon Seo"
+      ],
+      "doi": "10.33012/2023.18666",
+      "official_url": "https://www.ion.org/publications/abstract.cfm?articleID=18666",
+      "full_text_url": "https://arxiv.org/pdf/2302.11740",
+      "full_text_version": "arXiv:2302.11740v1，11页",
+      "pdf_pages": 11,
+      "pdf_sha256": "b5fea025bd377cf89e1f985e1f4e3f71a60a78ea9750dc4338f7ecd5a30fd92e",
+      "metadata_checked_date": "2026-12-08",
+      "crossref_url": "https://api.crossref.org/works/10.33012%2F2023.18666",
+      "crossref_verified": true,
+      "award": "未核实到该文获奖记录；按同主题 ITM 参考论文纳入",
+      "award_verified_url": null,
+      "access": "full text available; selected sections read",
+      "selected_pdf_pages_read": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        8
+      ],
+      "visual_page_checked": 2,
+      "not_included": "No full paper, figures or copied paragraphs bundled."
+    },
+    {
+      "id": "kozhaya",
+      "title": "Light will Guide You: Passive Joint DOA/FOA Sensing, Tracking, and Navigation with Unknown LEO Satellites",
+      "authors": [
+        "Sharbel Kozhaya",
+        "Joe Saroufim",
+        "Samer Hayek",
+        "Paul El-Kouba",
+        "Zaher M. Kassas"
+      ],
+      "doi": "10.1109/PLANS61210.2025.11028529",
+      "official_url": "https://ieeexplore.ieee.org/document/11028529/",
+      "full_text_url": "https://people.engineering.osu.edu/media/document/2025-05-19/kassas_light_will_guide_you_passive_joint_doa_foa_sensing_tracking_and_navigation_with_unknown_leo_satellites.pdf",
+      "full_text_version": "作者机构公开稿，12页",
+      "pdf_pages": 12,
+      "pdf_sha256": "42dda8a62c855f0303c503ed427d7bc9806ccaea83794b01ab1da3df346fae29",
+      "metadata_checked_date": "2026-12-08",
+      "crossref_url": "https://api.crossref.org/works/10.1109%2FPLANS61210.2025.11028529",
+      "crossref_verified": true,
+      "award": "PLANS 2025 Best-in-Track Paper Award，Integrated and Opportunistic Navigation Track",
+      "award_verified_url": "https://www.ion.org/newsletter/upload/ION-Summer2025.pdf#page=12",
+      "access": "full text available; selected sections read",
+      "selected_pdf_pages_read": [
+        1,
+        2,
+        7,
+        9,
+        11
+      ],
+      "visual_page_checked": 2,
+      "not_included": "No full paper, figures or copied paragraphs bundled."
+    },
+    {
+      "id": "gallon",
+      "title": "Robust Modeling of GNSS Orbit and Clock Error Dynamics",
+      "authors": [
+        "Elisa Gallon",
+        "Mathieu Joerger",
+        "Boris Pervan"
+      ],
+      "doi": "10.33012/navi.539",
+      "official_url": "https://www.ion.org/publications/abstract.cfm?articleID=102979",
+      "full_text_url": "https://navi.ion.org/content/navi/69/4/navi.539.full.pdf",
+      "full_text_version": "NAVIGATION开放期刊PDF，24页",
+      "pdf_pages": 24,
+      "pdf_sha256": "167085834636bd0149b1715ff4e44039f8f5de19aae6b222f4c1daf1b6d5a6c3",
+      "metadata_checked_date": "2026-12-08",
+      "crossref_url": "https://api.crossref.org/works/10.33012%2Fnavi.539",
+      "crossref_verified": true,
+      "award": "2022 Samuel M. Burka Award",
+      "award_verified_url": "https://www.ion.org/awards/Burka-2022.cfm",
+      "access": "full text available; selected sections read",
+      "selected_pdf_pages_read": [
+        1,
+        2,
+        7,
+        9,
+        10,
+        14
+      ],
+      "visual_page_checked": 2,
+      "not_included": "No full paper, figures or copied paragraphs bundled."
+    },
+    {
+      "id": "taylor",
+      "title": "Factor Graphs for Navigation Applications: A Tutorial",
+      "authors": [
+        "Clark Taylor",
+        "Jason Gross"
+      ],
+      "doi": "10.33012/navi.653",
+      "official_url": "https://www.ion.org/publications/abstract.cfm?articleID=103097",
+      "full_text_url": "https://navi.ion.org/content/navi/71/3/navi.653.full.pdf",
+      "full_text_version": "NAVIGATION开放期刊PDF，29页",
+      "pdf_pages": 29,
+      "pdf_sha256": "79dec5506a2d894b572dd6dc1f9f2d030a2350c920379fec78200a27b0b595a1",
+      "metadata_checked_date": "2026-12-08",
+      "crossref_url": "https://api.crossref.org/works/10.33012%2Fnavi.653",
+      "crossref_verified": true,
+      "award": "2024 Samuel M. Burka Award",
+      "award_verified_url": "https://www.ion.org/awards/2024-Burka.cfm",
+      "access": "full text available; selected sections read",
+      "selected_pdf_pages_read": [
+        1,
+        2,
+        3,
+        5,
+        13,
+        16,
+        20,
+        23
+      ],
+      "visual_page_checked": 2,
+      "not_included": "No full paper, figures or copied paragraphs bundled."
+    },
+    {
+      "id": "hu-leus",
+      "title": "Robust Differential Received Signal Strength-Based Localization",
+      "authors": [
+        "Yongchang Hu",
+        "Geert Leus"
+      ],
+      "doi": "10.1109/TSP.2017.2684741",
+      "journal": "IEEE Transactions on Signal Processing",
+      "year": 2017,
+      "volume": "65",
+      "issue": "12",
+      "pages": "3261-3276",
+      "official_url": "https://research.tudelft.nl/en/publications/robust-differential-received-signal-strength-based-localization/",
+      "metadata_checked_date": "2026-12-08",
+      "crossref_url": "https://api.crossref.org/works/10.1109%2FTSP.2017.2684741",
+      "crossref_verified": true,
+      "award": "未核实获奖；按研究关联与论证组织选入，不以获奖身份评价",
+      "award_verified_url": null,
+      "not_included": "No full paper, figures or copied paragraphs bundled.",
+      "full_text_url": "https://arxiv.org/pdf/1807.03530v1",
+      "full_text_version": "arXiv:1807.03530v1，2018-07-10上传，保留2017年期刊版式，16页",
+      "pdf_pages": 16,
+      "pdf_sha256": "b3e2a2d9a0b90107216c11f58f27a1a1cca5d6e70ef943c81d4f392b3ce04f5a",
+      "access": "local full text available; selected passages and sections read",
+      "selected_pdf_pages_read": [
+        1,
+        2,
+        3,
+        11,
+        12,
+        13
+      ],
+      "visual_page_checked": 11
+    },
+    {
+      "id": "bishop",
+      "title": "Optimality analysis of sensor-target localization geometries",
+      "authors": [
+        "Adrian N. Bishop",
+        "Barış Fidan",
+        "Brian D.O. Anderson",
+        "Kutluyıl Doğançay",
+        "Pubudu N. Pathirana"
+      ],
+      "doi": "10.1016/j.automatica.2009.12.003",
+      "journal": "Automatica",
+      "year": 2010,
+      "volume": "46",
+      "issue": "3",
+      "pages": "479-492",
+      "official_url": "https://researchportalplus.anu.edu.au/en/publications/optimality-analysis-of-sensor-target-localization-geometries/",
+      "metadata_checked_date": "2026-12-08",
+      "crossref_url": "https://api.crossref.org/works/10.1016%2Fj.automatica.2009.12.003",
+      "crossref_verified": true,
+      "award": "未核实获奖；按研究关联与论证组织选入，不以获奖身份评价",
+      "award_verified_url": null,
+      "not_included": "No full paper, figures or copied paragraphs bundled.",
+      "full_text_url": "https://www.csc.kth.se/~adrianb/docs/bishopGeometry2008.pdf#page=1",
+      "full_text_version": "作者稿标注2009-03-30；只核读搜索缓存提取的章节，未逐页核对正式版",
+      "pdf_pages": null,
+      "pdf_sha256": null,
+      "access": "author-manuscript text read through search cache; direct PDF retrieval returned HTTP 404; no local full text or visual validation",
+      "selected_sections_read": [
+        "1",
+        "3",
+        "3.1",
+        "4 opening",
+        "7"
+      ],
+      "selected_pdf_pages_read": [],
+      "visual_page_checked": null
+    }
+  ]
+}

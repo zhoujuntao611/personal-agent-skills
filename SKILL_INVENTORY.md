@@ -1,5 +1,7 @@
 # Agent Skills 全机盘点与整理结果
 
+> 本文保留初次全机盘点快照；当前注册清单为19个技能。后续 Supervisor 定制与验证见 [SUPERVISOR_REVIEW.md](SUPERVISOR_REVIEW.md)、registry/customizations.json 和 CHANGELOG.md。
+
 检查日期：2026-12-08（Asia/Shanghai）。审计读取技能及脚本源码，不执行被审计安装器。三份交付文档及注册清单位于本版本目录。
 
 ## 范围与计数

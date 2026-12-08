@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-08",
+  "skill": "uav-gnss-paper-supervisor",
+  "category": "research",
+  "upstream_revision": "364d96236dab51eacbeb45bcfb56ebd7e3938d5c",
+  "license": "CC-BY-NC-SA-4.0",
+  "purpose": "Domain-specific scientific argument and reference-paper writing guidance, not a global polish or literature search duplicate.",
+  "reference_papers": 7,
+  "full_text_pages_available": 108,
+  "reading_level": "Selected passages/sections in six local PDFs (108 pages) and cached sections of one author manuscript; not a full sentence-by-sentence audit. Bishop author PDF could not be downloaded or visually checked.",
+  "private_project_content_bundled": false,
+  "publication_review": "PUBLICATION_REVIEW.md",
+  "deployment_status": "verified-project-only",
+  "validation_status": "passed: quick_validate, 19 registered package hashes, original 18 unchanged, final runtime scope, local references and privacy checks, restore dry-run; one independent 5-request forward pass",
+  "registered_packages_after": 19,
+  "project": "D:/01_学习科研/科研项目/GNSS实验与论文/ion投稿",
+  "deployment_receipt": "state/20261208T054640Z-87816c4d84.json",
+  "runtime": [
+    {
+      "cwd": "D:/02_个人生活/个人档案/求职材料",
+      "enabled": 15,
+      "errors": [],
+      "custom_skill": []
+    },
+    {
+      "cwd": "D:/01_学习科研/科研项目/GNSS实验与论文/ion投稿",
+      "enabled": 21,
+      "errors": [],
+      "custom_skill": [
+        {
+          "name": "uav-gnss-paper-supervisor",
+          "description": "为 UAV/GNSS 导航安全、单无人机 RSS 无线电源定位、未知传播参数、航迹几何和 GNSS/INS 研究提供论文指导。 当用户要求论证研究贡献、组织论文、核对实验与结论、审阅科研稿件，或从参考论文学习写法时使用。 单纯检索文献、普通语言润色、求职或产品文案不触发；不把这套流程扩展到无关任务。",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\uav-gnss-paper-supervisor\\SKILL.md",
+          "scope": "repo",
+          "enabled": true,
+          "pluginId": null
+        }
+      ]
+    },
+    {
+      "cwd": "D:/01_学习科研/科研项目/报告",
+      "enabled": 20,
+      "errors": [],
+      "custom_skill": []
+    }
+  ],
+  "local_full_text_papers": 6,
+  "cached_author_manuscript_papers": 1,
+  "forward_test": {
+    "requests": 5,
+    "substantive_issues": 0,
+    "evidence": "evidence/supervisor-customization/forward-test.json",
+    "limits": "One independent pass; not proof across all future manuscripts or tool workflows.",
+    "tested_tree_sha256": "3f9237da263b5afdaf4c5470f97150459a3db287a203503585dc2f0b6c08c5e3",
+    "post_trial_change_scope": "Added two journal resources and bibliographic metadata; updated reading index and attribution. Core argument/review policy unchanged; final source/structure/scope checks repeated.",
+    "cases": [
+      "review-only scientific boundaries",
+      "given-data results paragraph",
+      "exactly four introduction paragraphs",
+      "general-career-writing exclusion",
+      "source-specific organization advice"
+    ]
+  },
+  "final_tree_sha256": "881714cb63d4fb49099e4416baaae3ab59bd7b92fab1138f9b6d9bd1d2e31e03",
+  "restore_validation": "dry-run passed after receipt revision; live project entry retained",
+  "additional_journal_access_limit": "Bishop et al. author manuscript text read through cached sections; live author PDF returned 404, no local PDF hash or visual check."
+}

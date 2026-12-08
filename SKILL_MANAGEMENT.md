@@ -1,6 +1,6 @@
 # Personal Agent Skills 管理说明
 
-本目录统一保存个人技能、来源记录、部署工具和整理结果。此次整理保留技能正文及附属文件，不安装新技能，不改系统或插件内置文件，不新增 `AGENTS.md` 规则。Supervisor-Skills 尚未下载，本次不处理，也不将同名 supervisor 进程或 agent 当作该技能包。
+本目录统一保存个人技能、来源记录、部署工具和整理结果。初次整理保留技能正文及附属文件，不改系统或插件内置文件，不新增 `AGENTS.md` 规则。后续按用户要求新增科研 Supervisor 定制版；上游原包只供评估，没有整包安装。
 
 ## 目录与管理范围
 
@@ -12,7 +12,7 @@ personal-agent-skills/
     product/      产品开发专用
     archive/      实验及归档
   registry/
-    managed-skills.json  18 个个人技能的部署注册清单
+    managed-skills.json  当前19个个人技能的部署注册清单
     inventory.json       全机扫描得到的技能路径、元数据和来源证据
     script-audit.json    脚本静态风险线索
   scripts/               部署、校验和恢复工具
@@ -21,14 +21,14 @@ personal-agent-skills/
   state/                 部署收据及恢复隔离目录，Git 忽略
 ```
 
-四类个人技能共 18 个：
+四类个人技能当前共19个：
 
 - **全局通用（1）**：`write-without-padding`，保留防御性与冗余写作审查。
-- **科研专用（5）**：`jupyter-notebook`、`matplotlib`、`scientific-visualization`、`patent-disclosure-skill`、`uav-gnss-research-advisor`。
+- **科研专用（6）**：`jupyter-notebook`、`matplotlib`、`scientific-visualization`、`patent-disclosure-skill`、`uav-gnss-research-advisor`、`uav-gnss-paper-supervisor`。
 - **产品开发专用（2）**：`write-prd`、`babysit`。
 - **实验及归档（10）**：`canvas`、`create-hook`、`create-rule`、`create-skill`、`create-subagent`、`migrate-to-skills`、`shell`、`statusline`、`update-cli-config`、`update-cursor-settings`。这些旧 Cursor 技能移出原发现目录，完整保留，部署工具不提供 archive 的批量启用。
 
-另将 `hatch-pet` 和 `hatch-pet.broken-20260914-122738` 两个缺少 `SKILL.md` 的遗留目录完整归档到 `skills/archive/`。它们不属于上述 18 个完整技能，也不纳入正常技能部署。
+另将 `hatch-pet` 和 `hatch-pet.broken-20260914-122738` 两个缺少 `SKILL.md` 的遗留目录完整归档到 `skills/archive/`。它们不属于上述19个完整技能，也不纳入正常技能部署。
 
 全机扫描记录了 2,462 个 `SKILL.md` 路径、2,109 种不同正文，全部读取成功，包括安装、插件版本、源码仓库、测试样例、缓存和路径别名。这个数字不表示安装了 2,462 个技能，也不表示它们同时进入上下文。实际安装状态、去重口径和格式问题以 [SKILL_INVENTORY.md](SKILL_INVENTORY.md) 及注册数据为准。
 
@@ -48,7 +48,7 @@ Jupyter 的旧目录仅保留一个指向统一管理目录 `scripts/` 的子 ju
 
 Codex 按技能描述选择技能，选中后才读取完整正文；支持用户级和项目级技能目录、链接目录，以及通过 `[[skills.config]]` 按路径禁用技能。修改启用配置后应重启，再查看选择列表。具体加载和禁用语义参见 [官方技能文档](https://learn.chatgpt.com/docs/build-skills)。
 
-独立 CLI 进程实际发现结果：普通项目 15 个启用项、0 错误；`ion投稿` 和 `报告` 两个科研项目各 20 个启用项、0 错误，其中 5 个科研技能的 scope 均为 `repo`。这些是受测 CLI 配置下的发现结果；本聊天已注入的技能清单与独立进程不同，不能据此判断是否已重载。重启 Codex 客户端后，应用新的技能目录与配置。
+初次整理时的独立 CLI 结果为普通目录15项、科研目录20项。加入 Supervisor 定制后，普通目录仍为15项，当前 `ion投稿` 项目21项（6个科研技能，均为 repo），`报告` 项目仍20项；三处均0错误。这些是受测 CLI 配置下的发现结果；本聊天已注入的技能清单与独立进程不同，不能据此判断是否已重载。重启 Codex 客户端后，应用新的技能目录与配置。
 
 ## 跨设备部署
 
@@ -155,3 +155,9 @@ PRD 的验收行为、专利的技术关系、论文的证据边界均应保留�
 `python scripts/sync.py` 查看状态；`pull` 仅在工作区干净、main 可以快进时拉取；`push` 仅推送已提交且通过完整性与出站检查的 main，不自动提交或强推。每台设备独立选择自己的全局目录和项目，不同步凭据、完整用户配置、原始备份或 state 收据。历史审计元数据中的旧路径仅供追溯。
 
 ChatGPT Work 同样支持 Skills，但当前本地部署脚本与 Codex 目录绑定。Work 的安装、启用、项目范围和工具依赖需单独验证；本次没有向 Work 安装插件。详见 README.md 的产品兼容性及官方来源。
+
+## Supervisor 定制与公开边界
+
+新增科研技能 `uav-gnss-paper-supervisor`，只在当前 ION 项目增加入口，未覆盖原有18个包，也未改变旧项目组合。原始上游版本只保存在忽略的 evidence/，不作为安装。变更前备份位置与校验记录保存在 evidence/supervisor-customization/。
+
+定制版的八个文件只包含领域规则、来源许可与七篇写法案例，没有个人路径、私人稿件作者名单、未发表结果或论文全文。补充 IEEE TSP 与 Automatica 案例，并明确后者仅核读作者稿的缓存章节、未复核正式版版式。原仓库仍有历史本机路径和未明许可记录，保持私有；公开版应另选经过审查的文件集。详细解释见 SUPERVISOR_REVIEW.md 和 PUBLICATION_REVIEW.md。

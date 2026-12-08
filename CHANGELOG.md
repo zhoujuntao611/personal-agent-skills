@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## 2026-12-08 · 科研 Supervisor 定制与公开复核
+
+- 用户确认评估 HKUSTDial/Supervisor-Skills 并由代理选择范文。固定上游 revision 364d96236dab51eacbeb45bcfb56ebd7e3938d5c，只在忽略的证据目录读取，不安装原包或运行其脚本。
+- 新增 skills/research/uav-gnss-paper-supervisor/：66行入口、领域/证据/七篇写法案例/书目资源及署名许可，共8个文件。以 CC BY-NC-SA 4.0 保留原作者、版本和修改说明。原路径为无（本次新建），当前项目入口为 ion投稿/.agents/skills/uav-gnss-paper-supervisor，链接到统一目录。
+- 按用户要求不限于 ION，补入 IEEE TSP 2017 的未知传播参数论文和 Automatica 2010 的定位几何论文。重核7个 DOI 与正式/机构记录；六篇本地全文共108页，只精读相关章节和页面。Automatica 作者稿只核读缓存章节，直接下载404，未验证其正式版版式；论文 PDF、图像和原段落不进入技能包。
+- 新增 SUPERVISOR_REVIEW.md 与 PUBLICATION_REVIEW.md：记录固定模板、机械词表、无证据优越性措辞等适配点，及原私有仓库的路径/许可/历史公开风险。没有更改 GitHub 可见性或创建公开仓库。
+- managed-skills.json 增加1项，现为19项；原有18个技能完整树哈希保持一致。变更前完整备份位于 backups/supervisor-customization-20261208-133809/，本机证据不进入 Git。
+- 当前 ION 科研项目只新增1个链接，其余5个入口跳过同内容；未全局部署，也未改变其他科研项目配置或当前论文。
+- 最终运行时复测：普通目录15、ION项目21、报告项目20，均0解析错误；新技能只在ION项目出现且 scope=repo。结构校验、19包完整性与恢复计划预检通过。独立行为试用完成5项，未发现实质问题；范围与局限见 registry/customizations.json。
+- 补充期刊案例后更新初次部署收据的预期树哈希，旧收据另行备份并保留修订记录；未实际撤销部署。报告生成器保留后续 CHANGELOG，初始盘点继续使用18包迁移快照，当前注记读取19包注册清单；针对性检查通过。
+- 原有私有 GitHub 同步与 Windows 链接部署继续沿用；本次新增内容提交到同一私有版本库，不向公开来源或 Work 上传论文。
+
 ## 2026-12-08 · GitHub 与 Windows 跨设备同步
 
 - 按用户明确要求，将仓库同步到本人私有 GitHub： https://github.com/zhoujuntao611/personal-agent-skills 。原审计提交和版本标签保留。
