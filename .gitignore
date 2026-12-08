@@ -1,0 +1,6 @@
+backups/
+evidence/
+state/
+__pycache__/
+*.pyc
+skills/**/__pycache__/

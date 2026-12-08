@@ -1,0 +1,7 @@
+{
+  "git_index_export": "D:\\Codex\\personal-agent-skills\\state\\checkout-verification-20261208",
+  "returncode": 0,
+  "output": "{\n  \"verified\": 18,\n  \"checks\": [\n    \"required-frontmatter\",\n    \"entrypoint-sha256\",\n    \"full-tree-sha256\",\n    \"no-source-links\"\n  ],\n  \"limitation\": \"Static package verification does not prove business/tool invocation.\"\n}\n",
+  "stderr": "",
+  "note": "Validates all 18 package trees after Git checkout with byte-preserving attributes; no skill code executed."
+}

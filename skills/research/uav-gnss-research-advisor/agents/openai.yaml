@@ -1,0 +1,8 @@
+interface:
+  display_name: "UAV/GNSS Research Advisor"
+  short_description: "UAV/GNSS literature verification and journal decisions"
+  default_prompt: "Use $uav-gnss-research-advisor to verify recent GNSS spoofing papers, compare methods, and recommend a journal in Chinese."
+
+policy:
+  allow_implicit_invocation: true
+

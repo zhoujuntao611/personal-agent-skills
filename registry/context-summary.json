@@ -1,0 +1,10 @@
+{
+  "before_enabled": 30,
+  "after_global_enabled": 15,
+  "after_research_enabled": 20,
+  "catalog_before_tokens_estimate": 2299,
+  "catalog_after_global_tokens_estimate": 1124,
+  "catalog_after_research_tokens_estimate": 1589,
+  "all_skill_md_bytes": 26420595,
+  "body_load_note": "All bodies are on-demand, not simultaneously resident. Token values are transparent CJK+chars/4 estimates, not tokenizer counts."
+}

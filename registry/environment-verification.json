@@ -1,0 +1,103 @@
+{
+  "builtin_entrypoints_checked": 499,
+  "entrypoint_changes": [],
+  "codex_builtin_script_changes": [],
+  "command_paths": {
+    "python": "D:\\anaconda\\python.EXE",
+    "python3": "C:\\Users\\FGFGFH\\AppData\\Local\\Microsoft\\WindowsApps\\python3.EXE",
+    "node": "D:\\New Folder\\node.EXE",
+    "npx": "D:\\New Folder\\npx.CMD",
+    "npm": "D:\\New Folder\\npm.CMD",
+    "uv": "C:\\Users\\FGFGFH\\.local\\bin\\uv.EXE",
+    "git": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\\dependencies\\native\\git\\cmd\\git.EXE",
+    "ffmpeg": null,
+    "pandoc": null,
+    "pdftoppm": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\\dependencies\\native\\poppler\\Library\\bin\\pdftoppm.EXE",
+    "xelatex": "D:\\texlive\\2026\\bin\\windows\\xelatex.EXE",
+    "dot": null
+  },
+  "note": "Command existence only; dependencies not installed. Source scripts not executed.",
+  "python_distributions": [
+    {
+      "distribution": "PyYAML",
+      "installed_metadata_version": "6.0.1"
+    },
+    {
+      "distribution": "numpy",
+      "installed_metadata_version": "1.26.4"
+    },
+    {
+      "distribution": "scipy",
+      "installed_metadata_version": "1.11.4"
+    },
+    {
+      "distribution": "pandas",
+      "installed_metadata_version": "2.1.4"
+    },
+    {
+      "distribution": "matplotlib",
+      "installed_metadata_version": "3.8.0"
+    },
+    {
+      "distribution": "seaborn",
+      "installed_metadata_version": "0.12.2"
+    },
+    {
+      "distribution": "plotly",
+      "installed_metadata_version": "5.9.0"
+    },
+    {
+      "distribution": "jupyter",
+      "installed_metadata_version": "1.0.0"
+    },
+    {
+      "distribution": "nbformat",
+      "installed_metadata_version": "5.9.2"
+    },
+    {
+      "distribution": "ipykernel",
+      "installed_metadata_version": "6.28.0"
+    },
+    {
+      "distribution": "requests",
+      "installed_metadata_version": "2.31.0"
+    },
+    {
+      "distribution": "python-docx",
+      "installed_metadata_version": "1.2.0"
+    },
+    {
+      "distribution": "python-pptx",
+      "installed_metadata_version": null
+    },
+    {
+      "distribution": "pypdf",
+      "installed_metadata_version": null
+    },
+    {
+      "distribution": "pdfplumber",
+      "installed_metadata_version": null
+    },
+    {
+      "distribution": "reportlab",
+      "installed_metadata_version": "5.0.1"
+    },
+    {
+      "distribution": "Pillow",
+      "installed_metadata_version": "10.2.0"
+    },
+    {
+      "distribution": "cadquery",
+      "installed_metadata_version": null
+    },
+    {
+      "distribution": "playwright",
+      "installed_metadata_version": "1.64.1"
+    },
+    {
+      "distribution": "pyzotero",
+      "installed_metadata_version": null
+    }
+  ],
+  "distribution_note": "Metadata lookup in the selected Anaconda Python only; no package imported, installed, or executed. Plugin-managed environments can differ."
+}

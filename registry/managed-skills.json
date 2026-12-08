@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "skills": [
+    {
+      "id": "update-cursor-settings",
+      "name": "update-cursor-settings",
+      "category": "archive",
+      "relative_path": "skills/archive/update-cursor-settings",
+      "original_path": "C:\\Users\\FGFGFH\\.agents\\skills\\update-cursor-settings",
+      "sha256": "cda7180339d1f03f9331915b20d835a5d414eac7f97f30faa530d3e485c9fbe5",
+      "tree_sha256": "a01e6c2ff5f19bff9a123518983a930a242723cb20fa57c01eeba0d757e86bed",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "redistribution": "license-required"
+    },
+    {
+      "id": "update-cli-config",
+      "name": "update-cli-config",
+      "category": "archive",
+      "relative_path": "skills/archive/update-cli-config",
+      "original_path": "C:\\Users\\FGFGFH\\.agents\\skills\\update-cli-config",
+      "sha256": "36993e9e2ae5a0f128c9ecab3ccfc19dc3b0d28574b98e33bbf9b9f94096baa4",
+      "tree_sha256": "14ee5084b83d2869cec6efce96ba36f7b558bd028fb1551b5ffd3acc8dbf75f1",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "redistribution": "license-required"
+    },
+    {
+      "id": "statusline",
+      "name": "statusline",
+      "category": "archive",
+      "relative_path": "skills/archive/statusline",
+      "original_path": "C:\\Users\\FGFGFH\\.agents\\skills\\statusline",
+      "sha256": "916c362d83f937ac0aa774afcfad78540cfff11fce93a06463b6f7ce1dcba195",
+      "tree_sha256": "608e31ba541aab315f962fc140ea57c88568d03ef80d359b6f68f9cc0e470942",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "redistribution": "license-required"
+    },
+    {
+      "id": "shell",
+      "name": "shell",
+      "category": "archive",
+      "relative_path": "skills/archive/shell",
+      "original_path": "C:\\Users\\FGFGFH\\.agents\\skills\\shell",
+      "sha256": "b354ce28c70af1d5c05bb6bf070a1823fadd470530993ab271a1cfcbe57ad4fe",
+      "tree_sha256": "6429a65127861ef1c3e88cc7573a77996248dd9c6000164d305646ef64eb8352",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "redistribution": "license-required"
+    },
+    {
+      "id": "migrate-to-skills",
+      "name": "migrate-to-skills",
+      "category": "archive",
+      "relative_path": "skills/archive/migrate-to-skills",
+      "original_path": "C:\\Users\\FGFGFH\\.agents\\skills\\migrate-to-skills",
+      "sha256": "ba4e939aa72a2e955e1b481743ff1db171fa0db13f43385f1ea90a9e7117a283",
+      "tree_sha256": "3b336978f98b18ffa6642b7df2fe0fdcd5b2cee78e521ecaebf089a9ba56dca4",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "redistribution": "license-required"
+    },
+    {
+      "id": "create-subagent",
+      "name": "create-subagent",
+      "category": "archive",
+      "relative_path": "skills/archive/create-subagent",
+      "original_path": "C:\\Users\\FGFGFH\\.agents\\skills\\create-subagent",
+      "sha256": "8874e78acaa6ae74e4252ba63cb6374eb6bfa47a324ff0542d0e28f9c01fb56a",
+      "tree_sha256": "0e03f5fba0e6d4087b3a41a94615a72bcae62441b8bbb2059f590aaf95876066",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "redistribution": "license-required"
+    },
+    {
+      "id": "create-skill",
+      "name": "create-skill",
+      "category": "archive",
+      "relative_path": "skills/archive/create-skill",
+      "original_path": "C:\\Users\\FGFGFH\\.agents\\skills\\create-skill",
+      "sha256": "eef7fb272bed18c4f3c3abf550d94ba9dac84bef86b4329f29eea199ec4e4931",
+      "tree_sha256": "db82f80dad16825bbb13f32ccacb339c5105a0faf4a6efcc60e2533dca478f24",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "redistribution": "license-required"
+    },
+    {
+      "id": "create-rule",
+      "name": "create-rule",
+      "category": "archive",
+      "relative_path": "skills/archive/create-rule",
+      "original_path": "C:\\Users\\FGFGFH\\.agents\\skills\\create-rule",
+      "sha256": "ff1de16edfb55f7190101ac2a8206a8bff1fef803c28a0b8a1943e9ffa175e4b",
+      "tree_sha256": "7da60fda9c58f8e50f018e625f2c56b540887c4b49e5ed286d926f456688e9f7",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "redistribution": "license-required"
+    },
+    {
+      "id": "create-hook",
+      "name": "create-hook",
+      "category": "archive",
+      "relative_path": "skills/archive/create-hook",
+      "original_path": "C:\\Users\\FGFGFH\\.agents\\skills\\create-hook",
+      "sha256": "3c96a121123c06ec801c7354eee5b5b5247c6521d7bd7dd1b9018cccc74a1e9c",
+      "tree_sha256": "c48bbf0243d874a0838797aeb3fc643fb70bdd4cedf25c633606a02b6cd753c7",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "redistribution": "license-required"
+    },
+    {
+      "id": "canvas",
+      "name": "canvas",
+      "category": "archive",
+      "relative_path": "skills/archive/canvas",
+      "original_path": "C:\\Users\\FGFGFH\\.agents\\skills\\canvas",
+      "sha256": "095730a96446b54313f3369c69aff070d09c82087fa8b109f803be81dddcc62b",
+      "tree_sha256": "0b190f211f1c0650cdab610432ae03f8b33ba3931e1ea4909c7cb6471101e3d4",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "redistribution": "license-required"
+    },
+    {
+      "id": "babysit",
+      "name": "babysit",
+      "category": "product",
+      "relative_path": "skills/product/babysit",
+      "original_path": "C:\\Users\\FGFGFH\\.agents\\skills\\babysit",
+      "sha256": "539fd01045f7b82148b995b35685c1798c3c87ca63924f378ac41202b8b001a2",
+      "tree_sha256": "3a911bb1eb87d928a0f18e53a69e198ed2d66b6bed99138489e2f2dc3a27195e",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "redistribution": "license-required"
+    },
+    {
+      "id": "write-without-padding",
+      "name": "write-without-padding",
+      "category": "global",
+      "relative_path": "skills/global/write-without-padding",
+      "original_path": "D:\\Codex\\.codex\\skills\\write-without-padding",
+      "sha256": "805eccd26e7441d4c3d4085f7bc58eb24d8f443ad9ec02c0e4d783ac4fd23cd9",
+      "tree_sha256": "6d9d911bf502ac25ce88d0c9479432536749e03063e6f0fe7ed95ce1d46563d7",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "redistribution": "license-required"
+    },
+    {
+      "id": "write-prd",
+      "name": "write-prd",
+      "category": "product",
+      "relative_path": "skills/product/write-prd",
+      "original_path": "D:\\Codex\\.codex\\skills\\write-prd",
+      "sha256": "4cdfa66ad5d971217ac2c4c6d17ed5f8700d424316accaa100da37d40aa8dd40",
+      "tree_sha256": "8a34270a4fffe9cb20445b06ff9914bd78f6c313713e8497aad95947e0406889",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "redistribution": "license-required"
+    },
+    {
+      "id": "uav-gnss-research-advisor",
+      "name": "uav-gnss-research-advisor",
+      "category": "research",
+      "relative_path": "skills/research/uav-gnss-research-advisor",
+      "original_path": "D:\\Codex\\.codex\\skills\\uav-gnss-research-advisor",
+      "sha256": "5f4a48c7a02a29032e0af4a9885f86ea87f8d5f0f8ed5b7e8fccdb9529d659f7",
+      "tree_sha256": "8f89f82ddb1c0e1a7874103c35522c7899193f5969cf4c957d104b66a4b4f2e0",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "redistribution": "license-required"
+    },
+    {
+      "id": "scientific-visualization",
+      "name": "scientific-visualization",
+      "category": "research",
+      "relative_path": "skills/research/scientific-visualization",
+      "original_path": "D:\\Codex\\.codex\\skills\\scientific-visualization",
+      "sha256": "e423d9a186260b5ae3a058cd2ece1f7fde534efc76b0e59d9aca137d42d3809e",
+      "tree_sha256": "1f6fd4faa961066bb21950ebcd0abb2424c933b2e1624613ae0917aa18a1278e",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "redistribution": "license-required"
+    },
+    {
+      "id": "patent-disclosure-skill",
+      "name": "patent-disclosure-skill",
+      "category": "research",
+      "relative_path": "skills/research/patent-disclosure-skill",
+      "original_path": "D:\\Codex\\.codex\\skills\\patent-disclosure-skill",
+      "sha256": "a81a34c87ab9ec57d742570ebfbd9e8e0a84da445b12cea856579de456fda23c",
+      "tree_sha256": "8170d794f222a62514069a46d8bfaf2f5b19fbae7e9cd5cbc97bfadda41e3e77",
+      "provenance": {
+        "source_urls": [],
+        "license": "MIT",
+        "license_evidence": [
+          {
+            "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\patent-disclosure-skill\\LICENSE",
+            "sha256": "d9329ae3b2de58aebaa015d8d1570513d48f1702318e6423896a4620845ab798",
+            "detected": "MIT",
+            "level": 0
+          }
+        ],
+        "manifests": [],
+        "git": null,
+        "author_evidence": {
+          "url": "https://github.com/handsomestWei/",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\patent-disclosure-skill\\README.md",
+          "line": 269,
+          "note": "README author link; exact upstream repository/revision not recovered"
+        }
+      },
+      "redistribution": "permitted"
+    },
+    {
+      "id": "matplotlib",
+      "name": "matplotlib",
+      "category": "research",
+      "relative_path": "skills/research/matplotlib",
+      "original_path": "D:\\Codex\\.codex\\skills\\matplotlib",
+      "sha256": "3558028333b2b9838eea455cf74a248b8825c8d8b0d2ab7830dd1520df879cca",
+      "tree_sha256": "4b67fd108d3154bf1b219f878b1711c98fc2cf645b4a995b1813479890649c25",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "redistribution": "license-required"
+    },
+    {
+      "id": "jupyter-notebook",
+      "name": "jupyter-notebook",
+      "category": "research",
+      "relative_path": "skills/research/jupyter-notebook",
+      "original_path": "D:\\Codex\\.codex\\skills\\jupyter-notebook",
+      "sha256": "62f102e8554b25716dccef0ffab4572d4e3eaf05ccc76562d33a065bc9c521fb",
+      "tree_sha256": "f36a800ddf42b8bac87a3f317b139ce4e1f43272048b93affacce4ce387aa935",
+      "provenance": {
+        "source_urls": [],
+        "license": "Apache-2.0",
+        "license_evidence": [
+          {
+            "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\jupyter-notebook\\LICENSE.txt",
+            "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9",
+            "detected": "Apache-2.0",
+            "level": 0
+          }
+        ],
+        "manifests": [],
+        "git": null
+      },
+      "redistribution": "permitted"
+    }
+  ]
+}

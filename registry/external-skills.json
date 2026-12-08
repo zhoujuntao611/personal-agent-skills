@@ -1,0 +1,120 @@
+{
+  "note": "Other agent runtime user skill directories; registered as references, not migrated or deployed by Codex. External runtime activation unverified.",
+  "skills": [
+    {
+      "id": "fc2a6099d5a8e15e",
+      "name": "patent-topic-selection",
+      "path": "C:\\Users\\FGFGFH\\.dsh\\skills\\patent-topic-selection\\SKILL.md",
+      "category": "research",
+      "sha256": "61f63e6b1df3558fd3e06b488d064b0cb6a494c479ac5bca11a5d1cdf208f74a",
+      "description": "专利选题方法论——从现有技术缺陷挖掘创新点、评估可专利性（新颖性/创造性/实用性）、规避已有专利布局，输出结构化的选题建议与风险提示。",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "dependencies": {
+        "metadata": {},
+        "declarations": [],
+        "imports": [],
+        "commands": [],
+        "linked_skills": [],
+        "tools": []
+      }
+    },
+    {
+      "id": "aedcb240d9ba5560",
+      "name": "patent-prior-art-search",
+      "path": "C:\\Users\\FGFGFH\\.dsh\\skills\\patent-prior-art-search\\SKILL.md",
+      "category": "research",
+      "sha256": "500d4a19e777a9a639d99c39c0da153106834ed0fd55ea2797ed4144100da74c",
+      "description": "专利查新检索与对比分析——构建中英文检索式（关键词+IPC分类号）、在专利数据库检索现有技术、制作特征对比表、判断新颖性与创造性，输出查新报告。",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "dependencies": {
+        "metadata": {},
+        "declarations": [],
+        "imports": [],
+        "commands": [],
+        "linked_skills": [],
+        "tools": []
+      }
+    },
+    {
+      "id": "e0dd6afe866eb032",
+      "name": "patent-drafting",
+      "path": "C:\\Users\\FGFGFH\\.dsh\\skills\\patent-drafting\\SKILL.md",
+      "category": "research",
+      "sha256": "547f8738efd466c2569131f8b5836e35c96208051051ca85e9f3bf553e95fcf7",
+      "description": "中国发明专利申请文件撰写——技术领域/背景技术/发明内容/附图说明/具体实施方式/权利要求书的规范化写作，含独立权利要求与从属权利要求的布局、软件方法专利的撰写要点。",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "dependencies": {
+        "metadata": {},
+        "declarations": [],
+        "imports": [],
+        "commands": [],
+        "linked_skills": [],
+        "tools": []
+      }
+    },
+    {
+      "id": "89fe455ebe7dcc0d",
+      "name": "literature-review",
+      "path": "C:\\Users\\FGFGFH\\.dsh\\skills\\literature-review\\SKILL.md",
+      "category": "research",
+      "sha256": "8096ce5f3f879f7ceefcdc83c6c5e2d1a8ede98edf4fa4466e7e338134d71176",
+      "description": "学术文献调研与综述报告——构建检索式、通过web_search检索中英文学术文献、筛选精读、按主题组织综述、输出带引用的结构化调研报告。",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "dependencies": {
+        "metadata": {},
+        "declarations": [],
+        "imports": [],
+        "commands": [],
+        "linked_skills": [],
+        "tools": []
+      }
+    },
+    {
+      "id": "d949f1ecb4541c6d",
+      "name": "gnss-spoofing-domain",
+      "path": "C:\\Users\\FGFGFH\\.dsh\\skills\\gnss-spoofing-domain\\SKILL.md",
+      "category": "research",
+      "sha256": "ca8169deff125ea91364afc317df22cbf505b81a20f86d49e7db9674f7e1ab36",
+      "description": "GNSS欺骗/抗欺骗领域知识库——欺骗类型、检测与防护方法分类、相关标准、中英术语表。撰写卫星导航欺骗方向专利、调研或答复审查意见前加载，确保用词规范、覆盖完整。",
+      "provenance": {
+        "source_urls": [],
+        "license": "not-declared",
+        "license_evidence": [],
+        "manifests": [],
+        "git": null
+      },
+      "dependencies": {
+        "metadata": {},
+        "declarations": [],
+        "imports": [],
+        "commands": [],
+        "linked_skills": [],
+        "tools": []
+      }
+    }
+  ]
+}

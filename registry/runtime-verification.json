@@ -1,0 +1,354 @@
+{
+  "method": "initialize + skills/list(forceReload=true), fresh app-server, no model turn",
+  "projects": [
+    {
+      "cwd": "D:/02_个人生活/个人档案/求职材料",
+      "skills": 15,
+      "enabled": 15,
+      "research": [],
+      "errors": []
+    },
+    {
+      "cwd": "d:\\专利2",
+      "skills": 20,
+      "enabled": 20,
+      "research": [
+        {
+          "name": "jupyter-notebook",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\jupyter-notebook\\SKILL.md"
+        },
+        {
+          "name": "matplotlib",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\matplotlib\\SKILL.md"
+        },
+        {
+          "name": "patent-disclosure-skill",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\patent-disclosure-skill\\SKILL.md"
+        },
+        {
+          "name": "scientific-visualization",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\scientific-visualization\\SKILL.md"
+        },
+        {
+          "name": "uav-gnss-research-advisor",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\uav-gnss-research-advisor\\SKILL.md"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "cwd": "d:\\课题3",
+      "skills": 20,
+      "enabled": 20,
+      "research": [
+        {
+          "name": "jupyter-notebook",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\jupyter-notebook\\SKILL.md"
+        },
+        {
+          "name": "matplotlib",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\matplotlib\\SKILL.md"
+        },
+        {
+          "name": "patent-disclosure-skill",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\patent-disclosure-skill\\SKILL.md"
+        },
+        {
+          "name": "scientific-visualization",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\scientific-visualization\\SKILL.md"
+        },
+        {
+          "name": "uav-gnss-research-advisor",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\uav-gnss-research-advisor\\SKILL.md"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "cwd": "D:\\01_学习科研\\科研项目\\专利",
+      "skills": 20,
+      "enabled": 20,
+      "research": [
+        {
+          "name": "jupyter-notebook",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\jupyter-notebook\\SKILL.md"
+        },
+        {
+          "name": "matplotlib",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\matplotlib\\SKILL.md"
+        },
+        {
+          "name": "patent-disclosure-skill",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\patent-disclosure-skill\\SKILL.md"
+        },
+        {
+          "name": "scientific-visualization",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\scientific-visualization\\SKILL.md"
+        },
+        {
+          "name": "uav-gnss-research-advisor",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\uav-gnss-research-advisor\\SKILL.md"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "cwd": "D:\\01_学习科研\\科研项目\\GNSS实验与论文\\ion投稿",
+      "skills": 20,
+      "enabled": 20,
+      "research": [
+        {
+          "name": "jupyter-notebook",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\jupyter-notebook\\SKILL.md"
+        },
+        {
+          "name": "matplotlib",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\matplotlib\\SKILL.md"
+        },
+        {
+          "name": "patent-disclosure-skill",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\patent-disclosure-skill\\SKILL.md"
+        },
+        {
+          "name": "scientific-visualization",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\scientific-visualization\\SKILL.md"
+        },
+        {
+          "name": "uav-gnss-research-advisor",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\uav-gnss-research-advisor\\SKILL.md"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "cwd": "D:\\01_学习科研\\科研项目\\工程课题\\干扰实验",
+      "skills": 20,
+      "enabled": 20,
+      "research": [
+        {
+          "name": "jupyter-notebook",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\jupyter-notebook\\SKILL.md"
+        },
+        {
+          "name": "matplotlib",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\matplotlib\\SKILL.md"
+        },
+        {
+          "name": "patent-disclosure-skill",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\patent-disclosure-skill\\SKILL.md"
+        },
+        {
+          "name": "scientific-visualization",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\scientific-visualization\\SKILL.md"
+        },
+        {
+          "name": "uav-gnss-research-advisor",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\uav-gnss-research-advisor\\SKILL.md"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "cwd": "D:\\01_学习科研\\科研项目\\工程课题\\SDR",
+      "skills": 20,
+      "enabled": 20,
+      "research": [
+        {
+          "name": "jupyter-notebook",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\jupyter-notebook\\SKILL.md"
+        },
+        {
+          "name": "matplotlib",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\matplotlib\\SKILL.md"
+        },
+        {
+          "name": "patent-disclosure-skill",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\patent-disclosure-skill\\SKILL.md"
+        },
+        {
+          "name": "scientific-visualization",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\scientific-visualization\\SKILL.md"
+        },
+        {
+          "name": "uav-gnss-research-advisor",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\uav-gnss-research-advisor\\SKILL.md"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "cwd": "D:\\01_学习科研\\科研项目\\报告",
+      "skills": 20,
+      "enabled": 20,
+      "research": [
+        {
+          "name": "jupyter-notebook",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\jupyter-notebook\\SKILL.md"
+        },
+        {
+          "name": "matplotlib",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\matplotlib\\SKILL.md"
+        },
+        {
+          "name": "patent-disclosure-skill",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\patent-disclosure-skill\\SKILL.md"
+        },
+        {
+          "name": "scientific-visualization",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\scientific-visualization\\SKILL.md"
+        },
+        {
+          "name": "uav-gnss-research-advisor",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\uav-gnss-research-advisor\\SKILL.md"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "cwd": "D:\\01_学习科研\\科研项目\\杂活\\文献综述",
+      "skills": 20,
+      "enabled": 20,
+      "research": [
+        {
+          "name": "jupyter-notebook",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\jupyter-notebook\\SKILL.md"
+        },
+        {
+          "name": "matplotlib",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\matplotlib\\SKILL.md"
+        },
+        {
+          "name": "patent-disclosure-skill",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\patent-disclosure-skill\\SKILL.md"
+        },
+        {
+          "name": "scientific-visualization",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\scientific-visualization\\SKILL.md"
+        },
+        {
+          "name": "uav-gnss-research-advisor",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\uav-gnss-research-advisor\\SKILL.md"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "cwd": "D:\\01_学习科研\\学习教学\\研究生课程\\大规模 作业",
+      "skills": 20,
+      "enabled": 20,
+      "research": [
+        {
+          "name": "jupyter-notebook",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\jupyter-notebook\\SKILL.md"
+        },
+        {
+          "name": "matplotlib",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\matplotlib\\SKILL.md"
+        },
+        {
+          "name": "patent-disclosure-skill",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\patent-disclosure-skill\\SKILL.md"
+        },
+        {
+          "name": "scientific-visualization",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\scientific-visualization\\SKILL.md"
+        },
+        {
+          "name": "uav-gnss-research-advisor",
+          "enabled": true,
+          "scope": "repo",
+          "path": "D:\\Codex\\personal-agent-skills\\skills\\research\\uav-gnss-research-advisor\\SKILL.md"
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

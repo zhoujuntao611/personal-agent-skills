@@ -1,0 +1,2 @@
+# Registry verification uses byte hashes. Preserve every file's original EOL.
+* -text
