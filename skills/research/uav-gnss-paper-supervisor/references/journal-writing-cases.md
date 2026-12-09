@@ -1,6 +1,6 @@
 # 期刊写法案例：未知参数与定位几何
 
-这两篇按研究关联和论证可学习性选入，不按期刊名替代内容判断，也不据此规定投稿目标。书目信息于2026-12-08用 Crossref 与作者机构记录交叉核验。它们与 [原五篇案例](paper-writing-cases.md) 按当前任务选读，不要求全部加载或全部引用。
+这两篇按研究关联和论证可学习性选入，不按期刊名替代内容判断，也不据此规定投稿目标。书目信息于2026-12-08用 Crossref 与作者机构记录交叉核验。按2026-12-09用户偏好，Hu–Leus 为主范文，Bishop 暂作理论补充；与 [三篇获奖主范文及同题对照](paper-writing-cases.md) 按任务选读，不要求全部加载或全部引用。
 
 ## Hu 与 Leus：先区分参数条件，再比较方法
 
@@ -14,11 +14,13 @@ Robust Differential Received Signal Strength-Based Localization，IEEE Transacti
 
 迁移边界：原文的静态锚点、白化假设、计算成本及仿真表现不直接等于单 UAV 的时序 RSS。不能把作差写成独立样本，也不能把原文性能、未知参数可估性或已有方法不足移植为当前工作的事实。
 
-## Bishop 等：定义“最优”之后再写定理
+## Bishop 等：理论补充，暂不作默认写作范文
 
 Optimality analysis of sensor-target localization geometries，Automatica，46(3)，479–492，2010。DOI `10.1016/j.automatica.2009.12.003`。[机构记录](https://researchportalplus.anu.edu.au/en/publications/optimality-analysis-of-sensor-target-localization-geometries/) · [正式记录](https://doi.org/10.1016/j.automatica.2009.12.003)。
 
 读取范围：作者稿标注2009-03-30，本次通过搜索缓存核读其 §1、§3–3.1、§4开头与§7；作者原 [PDF地址](https://www.csc.kth.se/~adrianb/docs/bishopGeometry2008.pdf#page=1) 直接获取返回404，未取得本地文件或复核版式。因此用章节定位，不把缓存页码当作期刊页码，不声称已逐页核对正式版。
+
+保留以下理论组织观察供按需参考；在进一步核读正式全文前，不将其升级为默认写作主范文。
 
 原文事实：先界定二维静态单目标及测量模型，§3–3.1 再定义 Fisher 信息行列式与几何最优性；§4讨论相应几何结果。§7明确无偏、有效估计等条件，讨论实际估计器及噪声设定改变时的适用范围。
 

@@ -333,8 +333,8 @@
       "category": "research",
       "relative_path": "skills/research/uav-gnss-paper-supervisor",
       "original_path": "D:\\Codex\\personal-agent-skills\\skills\\research\\uav-gnss-paper-supervisor",
-      "sha256": "587ba5276e20ce1a9a182bce423857ead3e007777304c0c2d0b30d5646ed9442",
-      "tree_sha256": "881714cb63d4fb49099e4416baaae3ab59bd7b92fab1138f9b6d9bd1d2e31e03",
+      "sha256": "2e01a8ef99eba3145146986d33725c95db323b9562ed3bf51000855782f9a7b2",
+      "tree_sha256": "28b7b5b7b80f7f7a9b9c500cefff8f7c87b94cd72c6cda891ea9e4c3100e3ee0",
       "provenance": {
         "kind": "personal-domain-adaptation",
         "source_urls": [

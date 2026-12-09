@@ -1,6 +1,6 @@
 {
   "name": "uav-gnss-supervisor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "UAV/GNSS paper structure, scientific evidence review, and reference-paper writing guidance.",
   "skills": "./skills/",
   "license": "CC-BY-NC-SA-4.0",

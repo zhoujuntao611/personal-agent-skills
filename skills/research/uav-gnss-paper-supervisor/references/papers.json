@@ -1,102 +1,6 @@
 {
-  "selection": "Seven purposively selected writing cases, 2010-2025; IEEE TSP, Automatica, ITM, PLANS and NAVIGATION. Not a systematic review, citation quota or universal venue style. Six local full texts (108 pages); one author-manuscript case read through cached sections with access limits recorded.",
+  "selection": "Seven retained references with four default writing examples: three officially awarded papers and the reviewed Hu-Leus IEEE TSP case. Bishop is supplementary theory; Smith and Lee are same-topic technical comparisons. Six local full texts (108 pages); Bishop access is limited to cached author-manuscript sections.",
   "papers": [
-    {
-      "id": "smith",
-      "title": "UAS-Based Radio Frequency Interference Localization Using Power Measurements",
-      "authors": [
-        "Casey Smith",
-        "Haoming Yan",
-        "Osama Abdul Hafez",
-        "Jeremy Hopwood",
-        "Mathieu Joerger"
-      ],
-      "doi": "10.33012/2024.19570",
-      "official_url": "https://www.ion.org/publications/abstract.cfm?articleID=19570",
-      "full_text_url": "https://www.hopwoodlab.com/assets/papers/smithUASbasedRadioFrequency2024.pdf",
-      "full_text_version": "作者公开稿，16页；正式记录1169–1183共15页",
-      "pdf_pages": 16,
-      "pdf_sha256": "0e0a0b7e371a9bc43a42cb37f9b59dc6a0558c77b9052945c41e5342b63cc5b1",
-      "metadata_checked_date": "2026-12-08",
-      "crossref_url": "https://api.crossref.org/works/10.33012%2F2024.19570",
-      "crossref_verified": true,
-      "award": "未核实到该文获奖记录；按同主题 ITM 参考论文纳入",
-      "award_verified_url": null,
-      "access": "full text available; selected sections read",
-      "selected_pdf_pages_read": [
-        1,
-        2,
-        3,
-        8,
-        9,
-        10,
-        13
-      ],
-      "visual_page_checked": 2,
-      "not_included": "No full paper, figures or copied paragraphs bundled."
-    },
-    {
-      "id": "lee",
-      "title": "Performance Evaluation and Hybrid Application of the Greedy and Predictive UAV Trajectory Optimization Methods for Localizing a Target Mobile Device",
-      "authors": [
-        "Halim Lee",
-        "Jiwon Seo"
-      ],
-      "doi": "10.33012/2023.18666",
-      "official_url": "https://www.ion.org/publications/abstract.cfm?articleID=18666",
-      "full_text_url": "https://arxiv.org/pdf/2302.11740",
-      "full_text_version": "arXiv:2302.11740v1，11页",
-      "pdf_pages": 11,
-      "pdf_sha256": "b5fea025bd377cf89e1f985e1f4e3f71a60a78ea9750dc4338f7ecd5a30fd92e",
-      "metadata_checked_date": "2026-12-08",
-      "crossref_url": "https://api.crossref.org/works/10.33012%2F2023.18666",
-      "crossref_verified": true,
-      "award": "未核实到该文获奖记录；按同主题 ITM 参考论文纳入",
-      "award_verified_url": null,
-      "access": "full text available; selected sections read",
-      "selected_pdf_pages_read": [
-        1,
-        2,
-        3,
-        5,
-        6,
-        8
-      ],
-      "visual_page_checked": 2,
-      "not_included": "No full paper, figures or copied paragraphs bundled."
-    },
-    {
-      "id": "kozhaya",
-      "title": "Light will Guide You: Passive Joint DOA/FOA Sensing, Tracking, and Navigation with Unknown LEO Satellites",
-      "authors": [
-        "Sharbel Kozhaya",
-        "Joe Saroufim",
-        "Samer Hayek",
-        "Paul El-Kouba",
-        "Zaher M. Kassas"
-      ],
-      "doi": "10.1109/PLANS61210.2025.11028529",
-      "official_url": "https://ieeexplore.ieee.org/document/11028529/",
-      "full_text_url": "https://people.engineering.osu.edu/media/document/2025-05-19/kassas_light_will_guide_you_passive_joint_doa_foa_sensing_tracking_and_navigation_with_unknown_leo_satellites.pdf",
-      "full_text_version": "作者机构公开稿，12页",
-      "pdf_pages": 12,
-      "pdf_sha256": "42dda8a62c855f0303c503ed427d7bc9806ccaea83794b01ab1da3df346fae29",
-      "metadata_checked_date": "2026-12-08",
-      "crossref_url": "https://api.crossref.org/works/10.1109%2FPLANS61210.2025.11028529",
-      "crossref_verified": true,
-      "award": "PLANS 2025 Best-in-Track Paper Award，Integrated and Opportunistic Navigation Track",
-      "award_verified_url": "https://www.ion.org/newsletter/upload/ION-Summer2025.pdf#page=12",
-      "access": "full text available; selected sections read",
-      "selected_pdf_pages_read": [
-        1,
-        2,
-        7,
-        9,
-        11
-      ],
-      "visual_page_checked": 2,
-      "not_included": "No full paper, figures or copied paragraphs bundled."
-    },
     {
       "id": "gallon",
       "title": "Robust Modeling of GNSS Orbit and Clock Error Dynamics",
@@ -126,7 +30,9 @@
         14
       ],
       "visual_page_checked": 2,
-      "not_included": "No full paper, figures or copied paragraphs bundled."
+      "not_included": "No full paper, figures or copied paragraphs bundled.",
+      "writing_role": "primary",
+      "selection_basis": "官方2022 Burka论文奖已核实；已核读数据、假设检验与误差建模的衔接。"
     },
     {
       "id": "taylor",
@@ -158,7 +64,43 @@
         23
       ],
       "visual_page_checked": 2,
-      "not_included": "No full paper, figures or copied paragraphs bundled."
+      "not_included": "No full paper, figures or copied paragraphs bundled.",
+      "writing_role": "primary",
+      "selection_basis": "官方2024 Burka论文奖已核实；已核读统一模型、符号和多种表示的组织。"
+    },
+    {
+      "id": "kozhaya",
+      "title": "Light will Guide You: Passive Joint DOA/FOA Sensing, Tracking, and Navigation with Unknown LEO Satellites",
+      "authors": [
+        "Sharbel Kozhaya",
+        "Joe Saroufim",
+        "Samer Hayek",
+        "Paul El-Kouba",
+        "Zaher M. Kassas"
+      ],
+      "doi": "10.1109/PLANS61210.2025.11028529",
+      "official_url": "https://ieeexplore.ieee.org/document/11028529/",
+      "full_text_url": "https://people.engineering.osu.edu/media/document/2025-05-19/kassas_light_will_guide_you_passive_joint_doa_foa_sensing_tracking_and_navigation_with_unknown_leo_satellites.pdf",
+      "full_text_version": "作者机构公开稿，12页",
+      "pdf_pages": 12,
+      "pdf_sha256": "42dda8a62c855f0303c503ed427d7bc9806ccaea83794b01ab1da3df346fae29",
+      "metadata_checked_date": "2026-12-08",
+      "crossref_url": "https://api.crossref.org/works/10.1109%2FPLANS61210.2025.11028529",
+      "crossref_verified": true,
+      "award": "PLANS 2025 Best-in-Track Paper Award，Integrated and Opportunistic Navigation Track",
+      "award_verified_url": "https://www.ion.org/newsletter/upload/ION-Summer2025.pdf#page=12",
+      "access": "full text available; selected sections read",
+      "selected_pdf_pages_read": [
+        1,
+        2,
+        7,
+        9,
+        11
+      ],
+      "visual_page_checked": 2,
+      "not_included": "No full paper, figures or copied paragraphs bundled.",
+      "writing_role": "primary",
+      "selection_basis": "官方PLANS 2025分轨最佳论文奖已核实；已核读观测、跟踪与系统验证的组织。"
     },
     {
       "id": "hu-leus",
@@ -193,7 +135,9 @@
         12,
         13
       ],
-      "visual_page_checked": 11
+      "visual_page_checked": 11,
+      "writing_role": "primary",
+      "selection_basis": "已核读相关章节及比较表；参数条件分层、模型与比较证据适合当前写法学习。同行评审期刊记录已核实，不以刊名单独判质。"
     },
     {
       "id": "bishop",
@@ -231,7 +175,89 @@
         "7"
       ],
       "selected_pdf_pages_read": [],
-      "visual_page_checked": null
+      "visual_page_checked": null,
+      "writing_role": "supplementary-theory",
+      "selection_basis": "仅核读作者稿缓存章节，正式版全文核读尚未完成；暂作定位几何理论补充。"
+    },
+    {
+      "id": "smith",
+      "title": "UAS-Based Radio Frequency Interference Localization Using Power Measurements",
+      "authors": [
+        "Casey Smith",
+        "Haoming Yan",
+        "Osama Abdul Hafez",
+        "Jeremy Hopwood",
+        "Mathieu Joerger"
+      ],
+      "doi": "10.33012/2024.19570",
+      "official_url": "https://www.ion.org/publications/abstract.cfm?articleID=19570",
+      "full_text_url": "https://www.hopwoodlab.com/assets/papers/smithUASbasedRadioFrequency2024.pdf",
+      "full_text_version": "作者公开稿，16页；正式记录1169–1183共15页",
+      "pdf_pages": 16,
+      "pdf_sha256": "0e0a0b7e371a9bc43a42cb37f9b59dc6a0558c77b9052945c41e5342b63cc5b1",
+      "metadata_checked_date": "2026-12-08",
+      "crossref_url": "https://api.crossref.org/works/10.33012%2F2024.19570",
+      "crossref_verified": true,
+      "award": "未核实到该文获奖记录；按同主题 ITM 参考论文纳入",
+      "award_verified_url": null,
+      "access": "full text available; selected sections read",
+      "selected_pdf_pages_read": [
+        1,
+        2,
+        3,
+        8,
+        9,
+        10,
+        13
+      ],
+      "visual_page_checked": 2,
+      "not_included": "No full paper, figures or copied paragraphs bundled.",
+      "writing_role": "topic-comparison",
+      "selection_basis": "用于同题测量链、先验和实测条件对照；未核实论文奖，不因相关性提升为默认写作主范文。"
+    },
+    {
+      "id": "lee",
+      "title": "Performance Evaluation and Hybrid Application of the Greedy and Predictive UAV Trajectory Optimization Methods for Localizing a Target Mobile Device",
+      "authors": [
+        "Halim Lee",
+        "Jiwon Seo"
+      ],
+      "doi": "10.33012/2023.18666",
+      "official_url": "https://www.ion.org/publications/abstract.cfm?articleID=18666",
+      "full_text_url": "https://arxiv.org/pdf/2302.11740",
+      "full_text_version": "arXiv:2302.11740v1，11页",
+      "pdf_pages": 11,
+      "pdf_sha256": "b5fea025bd377cf89e1f985e1f4e3f71a60a78ea9750dc4338f7ecd5a30fd92e",
+      "metadata_checked_date": "2026-12-08",
+      "crossref_url": "https://api.crossref.org/works/10.33012%2F2023.18666",
+      "crossref_verified": true,
+      "award": "未核实到该文获奖记录；按同主题 ITM 参考论文纳入",
+      "award_verified_url": null,
+      "access": "full text available; selected sections read",
+      "selected_pdf_pages_read": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        8
+      ],
+      "visual_page_checked": 2,
+      "not_included": "No full paper, figures or copied paragraphs bundled.",
+      "writing_role": "topic-comparison",
+      "selection_basis": "用于同题仿真比较、条件与手工切换对照；虽有同行评审记录，未核实论文奖，暂不作默认写作主范文。"
     }
-  ]
+  ],
+  "default_writing_examples": [
+    "gallon",
+    "taylor",
+    "kozhaya",
+    "hu-leus"
+  ],
+  "selection_policy": {
+    "updated": "2026-12-09",
+    "requested_by_user": "主要用获奖论文/确认优质论文",
+    "use": "Choose relevant primary examples first; supplementary references only as needed for theory or technical comparison. User-specified references take precedence.",
+    "quality_scope": "Based on verified awards and reviewed writing features; not a blanket certification of every result or of every paper in a venue."
+  }
 }

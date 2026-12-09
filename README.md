@@ -87,7 +87,7 @@ Codex 已有项目技能时，无需再为 Codex 安装此插件。插件副本�
 
 当前登记19个完整技能：全局1、科研6、产品2、归档10，另保留2个不完整归档目录。初次全机审计的18个包属于历史快照，原内容未改。
 
-新增 [uav-gnss-paper-supervisor](skills/research/uav-gnss-paper-supervisor/SKILL.md)，参考固定版本的 Supervisor-Skills 作领域改编，并学习七篇论文的论证组织，覆盖 IEEE Transactions on Signal Processing、Automatica、ION/PLANS/NAVIGATION。它负责研究贡献、论文结构和证据对齐，保留现有文献顾问和全局冗余审查的职责。
+新增 [uav-gnss-paper-supervisor](skills/research/uav-gnss-paper-supervisor/SKILL.md)，参考固定版本的 Supervisor-Skills 作领域改编。默认主要学习 Gallon、Taylor–Gross、Kozhaya 三篇获奖论文，以及已核读相关章节的 Hu–Leus（IEEE TSP 2017）；其余三篇保留作理论或同题技术补充。它负责研究贡献、论文结构和证据对齐，保留现有文献顾问和全局冗余审查的职责。
 
 本机只在当前 ION 科研项目启用；普通目录与其他已部署项目保持现有组合。新电脑选择 research 配置时会部署当前6个科研技能。原包没有整包安装，原有18个技能正文和当前论文均未修改。
 

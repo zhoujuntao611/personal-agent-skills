@@ -163,3 +163,5 @@ ChatGPT Work 同样支持 Skills，本地部署脚本仍面向 Codex。已另备
 定制版的八个文件只包含领域规则、来源许可与七篇写法案例，没有个人路径、私人稿件作者名单、未发表结果或论文全文。补充 IEEE TSP 与 Automatica 案例，并明确后者仅核读作者稿的缓存章节、未复核正式版版式。所有者选择直接公开原仓库并保留历史；原路径和未明许可记录不因此删除。详细解释见 SUPERVISOR_REVIEW.md 和 PUBLICATION_REVIEW.md。
 
 Work 插件中的八个源文件与科研主版本逐字节相同，另有 `agents/openai.yaml` 限制 Codex 隐式调用。用 `python scripts/verify_work_plugin.py` 核对副本、清单与许可，更新源文件时同步维护发布副本和版本。插件只提供安装源，不写入当前用户的插件配置或系统内置目录。
+
+2026-12-09 按用户要求，写法学习默认优先三篇已核实获奖论文与 Hu–Leus（IEEE TSP 2017）。Bishop 保留为理论补充，两篇 ITM 保留为同题技术/实验对照；七篇资源均保留，主范文清单与选用依据记录在 `references/papers.json`。Work 插件同步升级为1.0.1。

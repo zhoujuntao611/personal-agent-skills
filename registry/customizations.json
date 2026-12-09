@@ -11,7 +11,7 @@
   "private_project_content_bundled": false,
   "publication_review": "PUBLICATION_REVIEW.md",
   "deployment_status": "verified-project-only",
-  "validation_status": "passed: quick_validate, 19 registered package hashes, original 18 unchanged, final runtime scope, local references and privacy checks, restore dry-run; one independent 5-request forward pass",
+  "validation_status": "Reference-priority update passed: quick_validate, 19 canonical package hashes, original 18 unchanged, 4 primary and 3 supplementary roles, reference links, Work 1.0.1 source equality, final runtime scope and restore dry-run. Prior independent forward pass remains tied to its recorded version.",
   "registered_packages_after": 19,
   "project": "D:/01_学习科研/科研项目/GNSS实验与论文/ion投稿",
   "deployment_receipt": "state/20261208T054640Z-87816c4d84.json",
@@ -52,7 +52,7 @@
     "evidence": "evidence/supervisor-customization/forward-test.json",
     "limits": "One independent pass; not proof across all future manuscripts or tool workflows.",
     "tested_tree_sha256": "3f9237da263b5afdaf4c5470f97150459a3db287a203503585dc2f0b6c08c5e3",
-    "post_trial_change_scope": "Added two journal resources and bibliographic metadata; updated reading index and attribution. Core argument/review policy unchanged; final source/structure/scope checks repeated.",
+    "post_trial_change_scope": "Added two journal resources, then narrowed the default writing examples to four on 2026-12-09. Argument/review rules preserved. The previous independent pass is evidence for its recorded version, not a new trial of the current selection policy.",
     "cases": [
       "review-only scientific boundaries",
       "given-data results paragraph",
@@ -61,7 +61,48 @@
       "source-specific organization advice"
     ]
   },
-  "final_tree_sha256": "881714cb63d4fb49099e4416baaae3ab59bd7b92fab1138f9b6d9bd1d2e31e03",
-  "restore_validation": "dry-run passed after receipt revision; live project entry retained",
-  "additional_journal_access_limit": "Bishop et al. author manuscript text read through cached sections; live author PDF returned 404, no local PDF hash or visual check."
+  "final_tree_sha256": "28b7b5b7b80f7f7a9b9c500cefff8f7c87b94cd72c6cda891ea9e4c3100e3ee0",
+  "restore_validation": "Updated receipt dry-run passed on 2026-12-09; live project entry retained.",
+  "additional_journal_access_limit": "Bishop et al. author manuscript text read through cached sections; live author PDF returned 404, no local PDF hash or visual check.",
+  "updated": "2026-12-09",
+  "default_writing_examples": [
+    "gallon",
+    "taylor",
+    "kozhaya",
+    "hu-leus"
+  ],
+  "supplementary_references": {
+    "theory": [
+      "bishop"
+    ],
+    "topic_comparison": [
+      "smith",
+      "lee"
+    ]
+  },
+  "work_plugin_version": "1.0.1",
+  "validation_history": [
+    {
+      "date": "2026-12-09",
+      "change": "Prioritize awarded and reviewed writing examples",
+      "tree_sha256": "28b7b5b7b80f7f7a9b9c500cefff8f7c87b94cd72c6cda891ea9e4c3100e3ee0",
+      "default_writing_examples": [
+        "gallon",
+        "taylor",
+        "kozhaya",
+        "hu-leus"
+      ],
+      "checks": [
+        "frontmatter",
+        "19-package integrity",
+        "original-18 unchanged",
+        "reference roles and available evidence",
+        "local links",
+        "Work copy and version",
+        "runtime project scope",
+        "restore dry-run"
+      ],
+      "new_independent_forward_test": false
+    }
+  ]
 }
