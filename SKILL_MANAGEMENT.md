@@ -52,7 +52,7 @@ Codex 按技能描述选择技能，选中后才读取完整正文；支持用�
 
 ## 跨设备部署
 
-部署工具只使用本仓库已经保存的个人技能，不联网取包，不安装 Python/npm 依赖。先将私有仓库克隆到新设备，进入仓库根目录；管理器仅需 Python 3 标准库。跨设备持续同步推荐显式使用 --mode link，首次部署、日常拉取与推送命令见 README.md。
+部署工具只使用本仓库已经保存的个人技能，不联网取包，不安装 Python/npm 依赖。先将仓库克隆到新设备，进入仓库根目录；管理器仅需 Python 3 标准库。跨设备持续同步推荐显式使用 --mode link，首次部署、日常拉取与推送命令见 README.md。
 
 以下命令适用于 PowerShell；将示例项目路径换成实际目录。未加 `--apply` 的部署和恢复只预演。
 
@@ -130,7 +130,7 @@ PRD 的验收行为、专利的技术关系、论文的证据边界均应保留�
 
 ## 来源、许可证与脚本风险
 
-来源以本地 manifest、安装记录、Git remote/revision、许可证文件及其哈希为证据。缺证据标记 unknown，不根据目录名、作者名或依赖库的许可推定技能许可。个人来源未明确授权公开分发前，本仓库保持私用，只同步到本人私有 GitHub 仓库，不配置公开 remote，不发布插件或公开部署包。
+来源以本地 manifest、安装记录、Git remote/revision、许可证文件及其哈希为证据。缺证据标记 unknown，不根据目录名、作者名或依赖库的许可推定技能许可。所有者已于2026-12-09明确授权现有仓库直接公开；包级许可与缺口仍逐项保留，不为整个仓库赋予统一许可。
 
 本次没有运行被审计技能的安装器。尤其是专利技能 `tools/oa/book_to_skill_setup.py` 仍保留原始风险：读取远程 README 决定未固定版本的安装命令，并在 clone 回退时删除同名目标目录。`ensure-skill --no-install` 也会联网取 README。不要将这个脚本用作离线发现或验收命令；未来确需安装其依赖时，应先单独审阅来源和目标，取得明确授权并备份。
 
@@ -150,14 +150,16 @@ PRD 的验收行为、专利的技术关系、论文的证据边界均应保留�
 
 ## GitHub 与跨设备同步（2026-12-08）
 
-已授权同步到本人私有仓库 https://github.com/zhoujuntao611/personal-agent-skills 。跨设备以本机克隆目录为主版本，用 `--mode link` 创建入口：Windows 使用 junction，macOS/Linux 使用目录符号链接；原 `copy` 模式仍不覆盖旧内容，复制部署不会自动跟随仓库更新。
+2026-12-08 首次同步到私有仓库；2026-12-09 所有者明确授权该仓库直接公开： https://github.com/zhoujuntao611/personal-agent-skills 。跨设备以本机克隆目录为主版本，用 `--mode link` 创建入口：Windows 使用 junction，macOS/Linux 使用目录符号链接；原 `copy` 模式仍不覆盖旧内容，复制部署不会自动跟随仓库更新。
 
 `python scripts/sync.py` 查看状态；`pull` 仅在工作区干净、main 可以快进时拉取；`push` 仅推送已提交且通过完整性与出站检查的 main，不自动提交或强推。每台设备独立选择自己的全局目录和项目，不同步凭据、完整用户配置、原始备份或 state 收据。历史审计元数据中的旧路径仅供追溯。
 
-ChatGPT Work 同样支持 Skills，但当前本地部署脚本与 Codex 目录绑定。Work 的安装、启用、项目范围和工具依赖需单独验证；本次没有向 Work 安装插件。详见 README.md 的产品兼容性及官方来源。
+ChatGPT Work 同样支持 Skills，本地部署脚本仍面向 Codex。已另备 `.agents/plugins/marketplace.json` 和只含科研 Supervisor 的 Work 插件包，尚未实际在 Work 安装。桌面添加市场、界面安装及网页管理员导入步骤见 README.md；公开 GitHub 本身不会自动安装到 Work。
 
 ## Supervisor 定制与公开边界
 
 新增科研技能 `uav-gnss-paper-supervisor`，只在当前 ION 项目增加入口，未覆盖原有18个包，也未改变旧项目组合。原始上游版本只保存在忽略的 evidence/，不作为安装。变更前备份位置与校验记录保存在 evidence/supervisor-customization/。
 
-定制版的八个文件只包含领域规则、来源许可与七篇写法案例，没有个人路径、私人稿件作者名单、未发表结果或论文全文。补充 IEEE TSP 与 Automatica 案例，并明确后者仅核读作者稿的缓存章节、未复核正式版版式。原仓库仍有历史本机路径和未明许可记录，保持私有；公开版应另选经过审查的文件集。详细解释见 SUPERVISOR_REVIEW.md 和 PUBLICATION_REVIEW.md。
+定制版的八个文件只包含领域规则、来源许可与七篇写法案例，没有个人路径、私人稿件作者名单、未发表结果或论文全文。补充 IEEE TSP 与 Automatica 案例，并明确后者仅核读作者稿的缓存章节、未复核正式版版式。所有者选择直接公开原仓库并保留历史；原路径和未明许可记录不因此删除。详细解释见 SUPERVISOR_REVIEW.md 和 PUBLICATION_REVIEW.md。
+
+Work 插件中的八个源文件与科研主版本逐字节相同，另有 `agents/openai.yaml` 限制 Codex 隐式调用。用 `python scripts/verify_work_plugin.py` 核对副本、清单与许可，更新源文件时同步维护发布副本和版本。插件只提供安装源，不写入当前用户的插件配置或系统内置目录。

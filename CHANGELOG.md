@@ -1,5 +1,14 @@
 # CHANGELOG
 
+## 2026-12-09 · 按所有者要求公开与准备 Work 安装源
+
+- 用户明确要求现有仓库直接公开；GitHub 可见性已改为 Public，仓库及历史保留，没有创建替代仓库或重写历史。调整前7个文档/配置/脚本已备份到本机 backups/publication-20261209/。
+- 公开前检查3个历史提交的383个不同文件对象，未命中所检查的常见密钥格式；本机证据、备份、完整用户配置和 state 继续忽略。历史路径与未明许可证记录保留，不为全仓库赋予统一开源许可。
+- sync-policy.json 改记 public；同步器允许登记的 public/private，可见性变化不放宽固定仓库、origin/main、干净工作区、快进和出站检查。12项本地 Git 同步测试通过。
+- 新增 .agents/plugins/marketplace.json 与 plugins/uav-gnss-supervisor/ 安装源：只打包现有科研 Supervisor，八个源文件与主版本逐字节相同，另加 Codex 显式调用策略。保留 CC BY-NC-SA 4.0；不带 MCP、hook、自动安装器或论文。
+- 新增 scripts/verify_work_plugin.py 校验发布副本、清单、版本和许可；19个注册技能保持原样并通过完整性检查。没有修改系统或已安装插件，也未实际安装到另一台电脑或 Work。
+- README 补充另一台 Windows 的克隆、按项目部署、桌面 Work 市场命令、网页管理员导入步骤及精简流程说明；PUBLICATION_REVIEW.md 保留旧建议并明确记录新的用户决定。
+
 ## 2026-12-08 · 科研 Supervisor 定制与公开复核
 
 - 用户确认评估 HKUSTDial/Supervisor-Skills 并由代理选择范文。固定上游 revision 364d96236dab51eacbeb45bcfb56ebd7e3938d5c，只在忽略的证据目录读取，不安装原包或运行其脚本。

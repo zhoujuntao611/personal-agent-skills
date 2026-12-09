@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "uav-gnss-supervisor",
+  "version": "1.0.0",
+  "description": "UAV/GNSS paper structure, scientific evidence review, and reference-paper writing guidance.",
+  "author": {
+    "name": "Personal Agent Skills"
+  },
+  "repository": "https://github.com/zhoujuntao611/personal-agent-skills",
+  "license": "CC-BY-NC-SA-4.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "UAV/GNSS Paper Supervisor",
+        "shortDescription": "科研论文结构、证据审查与范文学习",
+        "developerName": "Personal Agent Skills",
+        "category": "Productivity"
+      }
+    }
+  }
+}

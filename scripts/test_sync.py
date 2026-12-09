@@ -136,6 +136,23 @@ class SyncTests(unittest.TestCase):
             self.policy_patch.temp_original(self.repo)
         self.assertNotIn(str(self.remote), str(error.exception))
 
+    def test_policy_accepts_public_and_private_for_expected_origin(self):
+        self.call(self.repo, "remote", "set-url", "origin", "https://github.com/owner/personal-agent-skills.git")
+        path = self.repo / "registry/sync-policy.json"
+        policy = json.loads(path.read_text("utf8"))
+        for visibility in ("public", "private"):
+            policy["visibility"] = visibility
+            path.write_text(json.dumps(policy), encoding="utf8")
+            self.assertEqual(self.policy_patch.temp_original(self.repo)["visibility"], visibility)
+
+    def test_policy_refuses_undeclared_visibility(self):
+        path = self.repo / "registry/sync-policy.json"
+        policy = json.loads(path.read_text("utf8"))
+        policy["visibility"] = "internal"
+        path.write_text(json.dumps(policy), encoding="utf8")
+        with self.assertRaises(sync.SyncError):
+            self.policy_patch.temp_original(self.repo)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

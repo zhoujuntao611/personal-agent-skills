@@ -1,0 +1,20 @@
+{
+  "name": "personal-agent-skills",
+  "interface": {
+    "displayName": "Personal Agent Skills"
+  },
+  "plugins": [
+    {
+      "name": "uav-gnss-supervisor",
+      "source": {
+        "source": "local",
+        "path": "./plugins/uav-gnss-supervisor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

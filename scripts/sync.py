@@ -35,8 +35,8 @@ def policy_for(repo):
     slug = policy.get("repository", "")
     if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", slug):
         raise SyncError("Invalid GitHub repository policy")
-    if policy.get("visibility") != "private" or policy.get("remote") != "origin" or policy.get("branch") != "main":
-        raise SyncError("This tool expects the registered private origin/main")
+    if policy.get("visibility") not in {"private", "public"} or policy.get("remote") != "origin" or policy.get("branch") != "main":
+        raise SyncError("This tool expects the registered origin/main with public or private visibility")
     top = Path(git(repo, "rev-parse", "--show-toplevel").stdout.strip()).resolve()
     if top != repo:
         raise SyncError("Use the repository root")

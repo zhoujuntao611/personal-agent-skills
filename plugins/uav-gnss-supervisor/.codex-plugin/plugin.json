@@ -1,0 +1,13 @@
+{
+  "name": "uav-gnss-supervisor",
+  "version": "1.0.0",
+  "description": "UAV/GNSS paper structure, scientific evidence review, and reference-paper writing guidance.",
+  "skills": "./skills/",
+  "license": "CC-BY-NC-SA-4.0",
+  "interface": {
+    "displayName": "UAV/GNSS Paper Supervisor",
+    "shortDescription": "科研论文结构、证据审查与范文学习",
+    "developerName": "Personal Agent Skills",
+    "category": "Productivity"
+  }
+}

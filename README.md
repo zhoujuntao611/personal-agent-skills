@@ -1,12 +1,12 @@
 # Personal Agent Skills
 
-个人技能的私有版本库，供同一账号在多台电脑上同步。GitHub 保存技能主版本和管理工具；每台电脑单独部署全局、科研和产品入口。归档技能不自动启用。
+个人技能版本库，供多台电脑同步。GitHub 保存技能主版本和管理工具；每台电脑单独部署全局、科研和产品入口。归档技能不自动启用。
 
-仓库：<https://github.com/zhoujuntao611/personal-agent-skills>（Private）。不要将仓库改为公开；本地审计记录包含个人路径，部分技能的包级许可证尚未恢复。
+仓库：<https://github.com/zhoujuntao611/personal-agent-skills>（Public，所有者于2026-12-09明确授权直接公开并保留历史）。许可按各包记录；未声明许可的目录不作统一开源授权。
 
 ## 另一台 Windows：首次使用
 
-准备 Git 和 Python 3.11 或更新版本，使用能够读取此私有仓库的 GitHub 账号。首次克隆时按 Git 的提示登录，不把凭据写进命令或配置文件。
+准备 Git 和 Python 3.11 或更新版本。公开克隆无需登录；推送修改仍需有仓库写权限的 GitHub 账号，不把凭据写进命令或配置文件。
 
 在 PowerShell 中执行：
 
@@ -59,13 +59,23 @@ python scripts/sync.py push
 
 技能采用通用 `SKILL.md` 格式。官方文档说明 ChatGPT 与 Codex 都支持 Skills；独立技能可用于桌面端，打包到插件后的技能还可用于网页和移动端的 Chat / Work。ChatGPT 使用 `@` 选择技能，Codex CLI/IDE 使用 `$` 或 `/skills`。[官方技能文档](https://learn.chatgpt.com/docs/build-skills)
 
-本仓库的 `manage.py` 面向本地 Codex 技能目录。GitHub 同步不等于已经安装到 ChatGPT Work；Work 需要在其实际环境中启用/导入技能或相应插件。本次未向 Work 安装技能，也未改它的设置。科研项目范围、Python 依赖和本机路径需要在 Work 中分别验证。[Skills & Plugins](https://learn.chatgpt.com/docs/skills-and-plugins)
+本仓库的 `manage.py` 面向本地 Codex 技能目录。Work 使用单独的插件包 `plugins/uav-gnss-supervisor/`，只包含这一个科研技能、参考资源与来源许可；不包含论文、私人数据、MCP 服务或自动安装器。本次准备安装源，没有在 Work 中安装。
 
-若以后要通过 GitHub 给 Work 工作区统一分发，可按插件市场格式打包后由工作区管理员导入；私有仓库受支持，但该导入是单独操作，需要相应管理员和仓库权限。[GitHub 插件市场同步](https://learn.chatgpt.com/docs/enterprise/plugin-management)
+**桌面 Work**：在已安装 Codex CLI 的电脑执行：
+
+```powershell
+codex plugin marketplace add zhoujuntao611/personal-agent-skills --ref main
+```
+
+重启 ChatGPT 桌面端，在 Plugins 中选择 **Personal Agent Skills** 来源，安装 **UAV/GNSS Paper Supervisor**。新建 Work 聊天，用 `@` 选择插件或其中的技能，提供当前稿件和本次要求。[官方本地市场与安装说明](https://developers.openai.com/plugins/build/plugins#add-a-marketplace-from-the-cli)
+
+**网页/团队 Work**：工作区管理员在 **Admin → Plugins → Add → Import marketplace** 输入本仓库 URL，Path 留空，分支选 `main`；导入后安装该插件，再用 `@` 选择。没有管理员入口时使用桌面方案，或由管理员导入。[官方 GitHub 导入步骤](https://learn.chatgpt.com/docs/enterprise/plugin-management)
+
+Codex 已有项目技能时，无需再为 Codex 安装此插件。插件副本额外设置 Codex 显式调用策略，避免与项目技能重复自动匹配；科研主版本仍在 `skills/research/`，原八个文件保持一致。维护时运行 `python scripts/verify_work_plugin.py` 检查副本，更新后增加插件版本并刷新市场；插件缓存不会仅因普通 `git pull` 自动更新。
 
 ## 备份、恢复与已知边界
 
-`backups/`、`evidence/`、`state/`、凭据和完整用户配置不进入 Git。私有仓库仍保留历史审计文档、来源记录及其中的本机路径，它们用于追溯，不是新电脑的部署目标。GitHub 不是原电脑完整备份的替代品。
+`backups/`、`evidence/`、`state/`、凭据和完整用户配置不进入 Git。仓库保留历史审计文档、来源记录及其中的本机路径，它们用于追溯，不是新电脑的部署目标。GitHub 不是原电脑完整备份的替代品。
 
 原有18个技能正文保持不变。特别是 Jupyter 入口仍假设旧全局 helper 路径：原电脑已有无 `SKILL.md` 的 helper 兼容目录；新电脑需要使用本仓库内 `skills/research/jupyter-notebook/scripts/new_notebook.py` 的真实路径。部署不会自行安装 Python/npm 依赖或连接外部服务。
 
@@ -81,4 +91,6 @@ python scripts/sync.py push
 
 本机只在当前 ION 科研项目启用；普通目录与其他已部署项目保持现有组合。新电脑选择 research 配置时会部署当前6个科研技能。原包没有整包安装，原有18个技能正文和当前论文均未修改。
 
-[上游评价与改编说明](SUPERVISOR_REVIEW.md) · [当前仓库公开复核](PUBLICATION_REVIEW.md)。仓库继续保持私有；新定制目录保留 CC BY-NC-SA 4.0 署名、非商业和相同方式共享条件。
+[上游评价与改编说明](SUPERVISOR_REVIEW.md) · [公开决定与历史复核](PUBLICATION_REVIEW.md)。定制技能保留 CC BY-NC-SA 4.0 署名、非商业和相同方式共享条件。
+
+流程：确定本次范围 → 核对研究问题、贡献和证据 → 按需学习范文 → 起草或修改 → 检查科学边界 → 做一次必要精简。可只做引言、某一段或仅评审。
